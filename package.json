@@ -1,0 +1,17 @@
+{
+  "name": "knex-code-along",
+  "version": "1.0.0",
+  "description": "learn content code along for knex",
+  "license": "ISC",
+  "author": "Jordan P",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "test": "test"
+  },
+  "dependencies": {
+    "express": "^5.2.1",
+    "knex": "^3.1.0",
+    "pg": "^8.20.0"
+  }
+}
